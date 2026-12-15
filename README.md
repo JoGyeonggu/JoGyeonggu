@@ -1,7 +1,7 @@
 <a href="https://gyeonggu.dev">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png">
-    <img src="./assets/banner-light.png" alt="경구의 기술 블로그: 만들면서 배운 것을 적어 둡니다." width="100%">
+    <img src="./assets/banner-light.png" alt="GYEONGGU: 만들면서 배운 것을 적어 둡니다." width="100%">
   </picture>
 </a>
 
