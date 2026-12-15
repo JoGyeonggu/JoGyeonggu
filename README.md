@@ -1,59 +1,42 @@
-
-### 📫 Contact
-
-<p>👤 Name: Jo Gyeonggu </p> 
-<p>📧 Email: wh941104@gmail.com</p>
-
----
-
-## 💡 Developer's Insight
-
-<div align="center">
+<a href="https://gyeonggu.dev">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png">
+    <img src="./assets/banner-light.png" alt="경구의 기술 블로그: 만들면서 배운 것을 적어 둡니다." width="100%">
+  </picture>
+</a>
 
 <p>
-저는 프로그래밍 언어를 도구로 바라보며,<br/>
-각 언어는 표현 방식의 차이일 뿐이라고 생각합니다.
+  <a href="https://gyeonggu.dev"><img src="https://img.shields.io/badge/Blog-gyeonggu.dev-0f7a54?style=flat-square&logo=astro&logoColor=white" alt="블로그 gyeonggu.dev"></a>
+  <a href="https://gyeonggu.dev/rss.xml"><img src="https://img.shields.io/badge/RSS-%EA%B5%AC%EB%8F%85-f26522?style=flat-square&logo=rss&logoColor=white" alt="RSS 구독"></a>
 </p>
 
-<p>
-새로운 언어가 도입되더라도 거부감 없이 빠르게 적응하며,<br/>
-변화를 두려워하지 않는 개발자입니다.
-</p>
+## 안녕하세요, 개발자 경구입니다
 
-<p>
-또한 코드에 끊임없이 의문을 던지며,<br/>
-더 나은 방식으로 발전시키는 과정을 즐깁니다.
-</p>
+프로그래밍 언어는 도구이고, 언어마다 표현 방식이 다를 뿐이라고 생각합니다.
+새로운 언어와 기술도 거부감 없이 빠르게 받아들이고, 코드에 끊임없이 질문을 던지며 더 나은 방식으로 다듬는 과정을 즐깁니다.
 
-</div>
+요즘은 AI 에이전트와 함께 일하는 방식을 실험하고, 그 과정에서 배운 것을 [블로그](https://gyeonggu.dev)에 적고 있습니다.
 
+## 최근 글
 
----
+<!-- BLOG-POST-LIST:START -->
+- [AI 시대에 필요한 자세: 기술의 변화보다 중요한 것은 인간의 변화다](https://gyeonggu.dev/blog/ai-era-mindset/) <sub>2026.12.15</sub>
+<!-- BLOG-POST-LIST:END -->
 
-### 🚀 Tech Stack
+<sub>블로그 RSS를 읽어 매일 자동으로 갱신됩니다.</sub>
 
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=Node.js&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+## 기술 스택
 
----
+| 분야 | 기술 |
+| :-- | :-- |
+| Backend | ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) |
+| Database | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square) |
+| Frontend | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) |
+| Infra | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white) |
+| AI | ![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white) |
+| Tools | ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
 
-### 📊 GitHub Stats
+## 연락
 
-<div align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=JoGyeonggu&show_icons=true&theme=radical" width="60%" />
-</div>
-
----
-
-### 🧰 Tools I Use
-
-![VSCode](https://img.shields.io/badge/VSCode-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJIDEA-000000?style=flat&logo=intellijidea&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-
-
+- 이메일: wh941104@gmail.com
+- 블로그: [gyeonggu.dev](https://gyeonggu.dev)
