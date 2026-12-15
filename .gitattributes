@@ -1,0 +1,2 @@
+# Keep the README updater script from labeling this profile repository as JavaScript.
+*.mjs linguist-detectable=false
