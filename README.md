@@ -13,7 +13,7 @@
 요즘은 AI 에이전트와 함께 일하는 방식을 실험하고, 그 과정에서 배운 것을 [블로그](https://gyeonggu.dev)에 적고 있습니다.
 
 <p>
-  <a href="https://gyeonggu.dev"><img src="https://img.shields.io/badge/Blog-gyeonggu.dev-0f7a54?style=flat-square&logo=astro&logoColor=white" alt="블로그 gyeonggu.dev"></a>
+  <a href="https://gyeonggu.dev"><img src="https://img.shields.io/badge/Blog-gyeonggu.dev-242424?style=flat-square&logo=astro&logoColor=white" alt="블로그 gyeonggu.dev"></a>
   <a href="https://gyeonggu.dev/rss.xml"><img src="https://img.shields.io/badge/RSS-%EA%B5%AC%EB%8F%85-f26522?style=flat-square&logo=rss&logoColor=white" alt="RSS 구독"></a>
 </p>
 
