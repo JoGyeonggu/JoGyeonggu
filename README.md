@@ -38,5 +38,5 @@
 
 ## 연락
 
-- 이메일: wh941104@gmail.com
+- 이메일: codej94@gmail.com
 - 블로그: [gyeonggu.dev](https://gyeonggu.dev)
