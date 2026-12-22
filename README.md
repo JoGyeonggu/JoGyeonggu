@@ -20,6 +20,7 @@
 ## 최근 글
 
 <!-- BLOG-POST-LIST:START -->
+- [Proxmox 사용법과 장점: 무료와 유료의 차이, 비용까지 한 번에 정리](https://gyeonggu.dev/blog/proxmox-ve-guide/) <sub>2026.12.21</sub>
 - [AI 시대에 필요한 자세: 기술의 변화보다 중요한 것은 인간의 변화다](https://gyeonggu.dev/blog/ai-era-mindset/) <sub>2026.12.15</sub>
 <!-- BLOG-POST-LIST:END -->
 
